@@ -1,0 +1,13 @@
+{
+  "name": "bokji-calendar",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22.18" },
+  "scripts": {
+    "build": "node build.ts",
+    "test": "node --test tests/*.test.ts",
+    "check": "node scripts/check.ts",
+    "serve": "node scripts/serve.ts",
+    "preview": "node scripts/preview.ts"
+  }
+}
